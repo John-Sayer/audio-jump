@@ -1,0 +1,21 @@
+{
+  "description": "听声跳跃 —— 纯音频节奏小游戏",
+  "appid": "touristappid",
+  "projectname": "audio-jump",
+  "compileType": "game",
+  "libVersion": "3.0.0",
+  "isGameTourist": true,
+  "setting": {
+    "es6": true,
+    "postcss": false,
+    "minified": false,
+    "urlCheck": false,
+    "uploadWithSourceMap": true,
+    "minifyWXSS": true,
+    "minifyWXML": true
+  },
+  "packOptions": {
+    "ignore": [],
+    "include": []
+  }
+}

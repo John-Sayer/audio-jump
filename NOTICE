@@ -1,0 +1,22 @@
+audio-jump
+
+This product is licensed under the Apache License, Version 2.0.
+
+Third-party components and assets:
+
+- Qwen3-TTS-12Hz-0.6B-CustomVoice: Apache License 2.0, by the Qwen team.
+  The voice prompts in web/audio and minigame/audio were generated with
+  this model using its preset speaker "Vivian". Model weights are not
+  included in this repository.
+- Kenney Music Jingles: CC0 1.0, by Kenney (https://kenney.nl/assets/music-jingles).
+  The files win.wav and lose.wav are converted from the STEEL02 and STEEL12
+  jingles in that pack.
+- "Twinkle, Twinkle, Little Star" (Ah! vous dirai-je, maman, c. 1761):
+  public domain. Only the melody is used, synthesized at runtime.
+- WeChat Mini Game runtime and WeChat DevTools: proprietary software by
+  Tencent. They are not included in this repository.
+
+No other third-party images, fonts, music, or sound files are included.
+
+The names of the copyright holders may not be used to endorse or promote
+products derived from this software without specific prior written permission.
